@@ -22,6 +22,7 @@
     "version": "pnpm meta-updater && ./version.sh && git add ."
   },
   "dependencies": {
+    "@cornerstonejs/codec-openjpeg": "^1.2.4",
     "@deck.gl/core": "~8.8.6",
     "@deck.gl/geo-layers": "~8.8.6",
     "@deck.gl/layers": "~8.8.6",
