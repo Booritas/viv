@@ -8,7 +8,13 @@ import { parseFilename, OmeTiffSelection } from './lib/utils';
 import { load as loadOme } from './ome-tiff';
 import { load as loadMulti, MultiTiffImage } from './multi-tiff';
 
+import JP2KDecoder from './lib/jp2k-decoder';
+import { loadJp2KDecoder } from './lib/decodeJPEG2000';
+
+await loadJp2KDecoder()
+
 addDecoder(5, () => LZWDecoder);
+addDecoder(33003, () => JP2KDecoder);
 
 interface TiffOptions {
   headers?: Headers | Record<string, string>;
